@@ -22,8 +22,6 @@ public class Producer implements CommandLineRunner {
     @Inject
     PSRedisTemplate template;
 
-    //@Inject
-    //Receiver receiver;
 
     @Inject
     PSRedisListenerContainer container;
